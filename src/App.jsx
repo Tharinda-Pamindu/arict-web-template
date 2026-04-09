@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
+import arictLogo from './assets/ARICT.png'
 import './App.css'
 
 const MatrixScene = lazy(() => import('./components/MatrixScene'))
@@ -173,7 +174,7 @@ function App() {
       <header className="topbar">
         <a className="brand" href="#home" aria-label="ARICT home">
           <div>
-            <img className='brand-img' src='/src/assets/ARICT.png' alt='ARICT logo'/>
+            <img className="brand-img" src={arictLogo} alt="ARICT logo" />
           </div>
         </a>
 
