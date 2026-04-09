@@ -155,7 +155,7 @@ function App() {
       {isLoading ? (
         <div className={`preloader ${preloaderExit ? 'is-exiting' : ''}`} role="status" aria-live="polite" aria-label="Loading ARICT website">
           <div className="preloader-content">
-            <div className="preloader-mark" aria-hidden="true" />
+            <img className='brand-img' src={arictLogo} alt="ARICT logo" />
             <h2>Booting ARICT Grid</h2>
             <p>Initializing secure protocol...</p>
             <div className="preloader-progress" aria-hidden="true">
